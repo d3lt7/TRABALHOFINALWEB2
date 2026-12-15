@@ -210,4 +210,4 @@ Recuperação de senha por e-mail, módulo financeiro, notificações por e-mail
 
 ## 22. Autoria e licença
 
-Autor: Helberth Renan Gomes de Sousa — Sistemas de Informação, IFNMG Campus Salinas. Licença: ver [LICENSE](LICENSE).
+Autor: Helberth Renan Gomes de Sousa, Lucas luidy , Mirian leal, Felipe ,Luiz — Sistemas de Informação, IFNMG Campus Salinas. Licença: ver [LICENSE](LICENSE).
